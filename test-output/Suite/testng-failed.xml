@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" parallel="methods" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="1" parallel="methods" name="Test(failed)">
+    <classes>
+      <class name="com.hclTech.newProject.Dooming">
+        <methods>
+          <include name="testcase"/>
+          <include name="driveClosure"/>
+          <include name="skip"/>
+          <include name="tc10"/>
+          <include name="tc8"/>
+          <include name="cl"/>
+          <include name="testcase3"/>
+          <include name="tc9"/>
+          <include name="tc6"/>
+          <include name="testcase2"/>
+          <include name="tc7"/>
+          <include name="tc4"/>
+          <include name="tc5"/>
+        </methods>
+      </class> <!-- com.hclTech.newProject.Dooming -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
