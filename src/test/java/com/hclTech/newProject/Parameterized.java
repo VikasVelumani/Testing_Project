@@ -34,6 +34,8 @@ public class Parameterized {
 		d.findElement(By.xpath("//*[@id=\"password\"]")).sendKeys(password);
 		System.out.print(username);
 		System.out.print(password);
+		Thread.sleep(3000);
+		Thread.sleep(1000);
 //		d.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 	}
 }
