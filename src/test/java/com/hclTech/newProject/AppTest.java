@@ -9,5 +9,6 @@ public class AppTest {
   @Test
   public void shouldAnswerWithTrue() {
     assertTrue(true);
+    Thread.sleep(2000);
   }
 }
